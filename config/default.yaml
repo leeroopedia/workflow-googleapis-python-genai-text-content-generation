@@ -1,0 +1,16 @@
+# Default generation configuration
+#
+# These values provide sensible defaults for general-purpose text generation.
+# Override them by editing this file or by passing a custom config in code.
+
+model: "gemini-2.0-flash"
+
+generation:
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 40
+  max_output_tokens: 8192
+  candidate_count: 1
+  # system_instruction: "You are a helpful assistant."
+  # stop_sequences: ["\n\n"]
+  # response_mime_type: "application/json"
